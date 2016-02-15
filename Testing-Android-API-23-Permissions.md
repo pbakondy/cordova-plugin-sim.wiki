@@ -4,6 +4,7 @@ Start a new ionic project and add this plugin
 
 ```
 ionic start testing blank
+cd testing
 ionic plugin add cordova-plugin-sim
 ``` 
 
