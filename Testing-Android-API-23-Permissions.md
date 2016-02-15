@@ -1,9 +1,10 @@
 You can test Android 6 permissions with the following simple implementation
 
-Start a new ionic project
+Start a new ionic project and add this plugin
 
 ```
 ionic start testing blank
+ionic plugin add cordova-plugin-sim
 ``` 
 
 Add new file: `www/js/MainCtrl.js`
