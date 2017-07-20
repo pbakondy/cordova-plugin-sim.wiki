@@ -5,7 +5,7 @@ Start a new ionic project and add this plugin
 ```
 ionic start testing blank
 cd testing
-ionic plugin add cordova-plugin-sim
+ionic cordova plugin add cordova-plugin-sim
 ``` 
 
 Add new file: `www/js/MainCtrl.js`
